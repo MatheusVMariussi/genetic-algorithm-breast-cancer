@@ -30,7 +30,7 @@ O script `TDE3.py` implementa uma solução de *wrapper-based feature selection*
     python TDE3.py
     ```
 4.  Ao final da execução, o script irá:
-    * Imprimir a tabela de resultados comparativos no console[cite: 194, 195].
+    * Imprimir a tabela de resultados comparativos no console.
     * Gerar o gráfico `ga_refined_results.png` com a análise consolidada das execuções.
     * Salvar o `Log.txt` com o output detalhado de cada um dos 20 *runs*.
 
@@ -38,7 +38,7 @@ O script `TDE3.py` implementa uma solução de *wrapper-based feature selection*
 
 A análise dos 20 *runs* independentes mostrou que o GA é extremamente eficaz em reduzir a dimensionalidade, mas apresentou alta variabilidade nos resultados de acurácia. Em média, o GA foi inferior ao *baseline*, mas o **melhor *run*** individual conseguiu superar o *baseline* usando 80% menos *features*.
 
-A tentativa de usar um *Ensemble* com os 3 melhores modelos (baseado no fitness de validação) teve um desempenho significativamente pior (84.21%), indicando *overfitting* ao conjunto de validação[cite: 90, 97].
+A tentativa de usar um *Ensemble* com os 3 melhores modelos (baseado no fitness de validação) teve um desempenho significativamente pior (84.21%), indicando *overfitting* ao conjunto de validação.
 
 ### Tabela Comparativa (Média de 20 Execuções)
 
@@ -51,12 +51,12 @@ A tentativa de usar um *Ensemble* com os 3 melhores modelos (baseado no fitness 
 ### Melhor Run (Individual)
 
 O melhor *run* individual alcançou **93.86%** de acurácia no conjunto de teste (superando o *baseline* em +0.88%) usando apenas **6 *features***:
-* `mean texture` [cite: 102]
-* `radius error` [cite: 103]
-* `texture error` [cite: 104]
-* `perimeter error` [cite: 105]
-* `worst radius` [cite: 106]
-* `worst perimeter` [cite: 107]
+* `mean texture`
+* `radius error`
+* `texture error`
+* `perimeter error`
+* `worst radius`
+* `worst perimeter`
 
 ## 📈 Visualização dos Resultados
 
