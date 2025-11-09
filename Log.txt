@@ -1,0 +1,180 @@
+======================================================================
+ Config: Pop=250, Gen=150, Runs=20
+ Técnicas: Fitness=validação, Regularização=0.002
+ Ensemble: True (Top-3)
+======================================================================
+Dataset: 569 amostras, 30 features
+Train: 341 | Val: 114 | Test: 114
+
+[1] Avaliando BASELINE (todas as features)...
+    Acurácia: 0.9298 (92.98%) | Tempo: 1.52s
+
+[2] Executando GA REFINADO (20 runs)...
+
+    RUN 1/20
+Gerações:  37%|██████████████████████████                                             | 55/150 [00:07<00:07, 12.56it/s]
+    Early stopping na geração 57
+Gerações:  37%|██████████████████████████▌                                            | 56/150 [00:07<00:12,  7.37it/s]
+    Features: 6/30 | Fitness: 0.9908 | Acurácia Teste: 0.8509 | Tempo: 7.61s
+
+    RUN 2/20
+Gerações:  40%|████████████████████████████▍                                          | 60/150 [00:04<00:07, 12.67it/s]
+    Early stopping na geração 61
+Gerações:  40%|████████████████████████████▍                                          | 60/150 [00:04<00:07, 12.44it/s]
+    Features: 6/30 | Fitness: 0.9908 | Acurácia Teste: 0.8509 | Tempo: 4.82s
+
+    RUN 3/20
+Gerações:  55%|██████████████████████████████████████▊                                | 82/150 [00:06<00:05, 12.64it/s]
+    Early stopping na geração 84
+Gerações:  55%|███████████████████████████████████████▎                               | 83/150 [00:06<00:05, 12.56it/s]
+    Features: 4/30 | Fitness: 0.9910 | Acurácia Teste: 0.8421 | Tempo: 6.61s
+
+    RUN 4/20
+Gerações:  39%|███████████████████████████▍                                           | 58/150 [00:04<00:07, 12.61it/s]
+    Early stopping na geração 60
+Gerações:  39%|███████████████████████████▉                                           | 59/150 [00:04<00:07, 12.46it/s]
+    Features: 7/30 | Fitness: 0.9732 | Acurácia Teste: 0.9298 | Tempo: 4.74s
+
+    RUN 5/20
+Gerações:  32%|██████████████████████▋                                                | 48/150 [00:03<00:08, 12.62it/s]
+    Early stopping na geração 50
+Gerações:  33%|███████████████████████▏                                               | 49/150 [00:03<00:08, 12.37it/s]
+    Features: 6/30 | Fitness: 0.9733 | Acurácia Teste: 0.9386 | Tempo: 3.96s
+
+    RUN 6/20
+Gerações:  31%|█████████████████████▊                                                 | 46/150 [00:03<00:08, 12.67it/s]
+    Early stopping na geração 47
+Gerações:  31%|█████████████████████▊                                                 | 46/150 [00:03<00:08, 12.41it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.71s
+
+    RUN 7/20
+Gerações:  33%|███████████████████████▋                                               | 50/150 [00:03<00:07, 12.95it/s]
+    Early stopping na geração 52
+Gerações:  34%|████████████████████████▏                                              | 51/150 [00:04<00:07, 12.59it/s]
+    Features: 4/30 | Fitness: 0.9910 | Acurácia Teste: 0.8421 | Tempo: 4.05s
+
+    RUN 8/20
+Gerações:  36%|█████████████████████████▌                                             | 54/150 [00:04<00:07, 12.64it/s]
+    Early stopping na geração 56
+Gerações:  37%|██████████████████████████                                             | 55/150 [00:04<00:07, 12.41it/s]
+    Features: 6/30 | Fitness: 0.9908 | Acurácia Teste: 0.8509 | Tempo: 4.44s
+
+    RUN 9/20
+Gerações:  29%|████████████████████▊                                                  | 44/150 [00:03<00:08, 12.65it/s]
+    Early stopping na geração 45
+Gerações:  29%|████████████████████▊                                                  | 44/150 [00:03<00:08, 12.37it/s]
+    Features: 6/30 | Fitness: 0.9733 | Acurácia Teste: 0.9386 | Tempo: 3.56s
+
+    RUN 10/20
+Gerações:  32%|██████████████████████▋                                                | 48/150 [00:03<00:08, 12.67it/s]
+    Early stopping na geração 50
+Gerações:  33%|███████████████████████▏                                               | 49/150 [00:03<00:08, 12.47it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.93s
+
+    RUN 11/20
+Gerações:  32%|██████████████████████▋                                                | 48/150 [00:03<00:07, 12.81it/s]
+    Early stopping na geração 50
+Gerações:  33%|███████████████████████▏                                               | 49/150 [00:03<00:08, 12.53it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.91s
+
+    RUN 12/20
+Gerações:  31%|█████████████████████▊                                                 | 46/150 [00:03<00:08, 12.70it/s]
+    Early stopping na geração 48
+Gerações:  31%|██████████████████████▏                                                | 47/150 [00:03<00:08, 12.55it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.75s
+
+    RUN 13/20
+Gerações:  31%|█████████████████████▊                                                 | 46/150 [00:03<00:08, 12.60it/s]
+    Early stopping na geração 48
+Gerações:  31%|██████████████████████▏                                                | 47/150 [00:03<00:08, 12.41it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.79s
+
+    RUN 14/20
+Gerações:  35%|████████████████████████▌                                              | 52/150 [00:04<00:07, 12.65it/s]
+    Early stopping na geração 53
+Gerações:  35%|████████████████████████▌                                              | 52/150 [00:04<00:07, 12.42it/s]
+    Features: 4/30 | Fitness: 0.9822 | Acurácia Teste: 0.8684 | Tempo: 4.19s
+
+    RUN 15/20
+Gerações:  36%|█████████████████████████▌                                             | 54/150 [00:04<00:07, 12.61it/s]
+    Early stopping na geração 55
+Gerações:  36%|█████████████████████████▌                                             | 54/150 [00:04<00:07, 12.43it/s]
+    Features: 6/30 | Fitness: 0.9733 | Acurácia Teste: 0.9386 | Tempo: 4.35s
+
+    RUN 16/20
+Gerações:  28%|███████████████████▉                                                   | 42/150 [00:03<00:08, 12.65it/s]
+    Early stopping na geração 44
+Gerações:  29%|████████████████████▎                                                  | 43/150 [00:03<00:08, 12.39it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.47s
+
+    RUN 17/20
+Gerações:  32%|██████████████████████▋                                                | 48/150 [00:03<00:08, 12.66it/s]
+    Early stopping na geração 49
+Gerações:  32%|██████████████████████▋                                                | 48/150 [00:03<00:08, 12.52it/s]
+    Features: 2/30 | Fitness: 0.9648 | Acurácia Teste: 0.9211 | Tempo: 3.84s
+
+    RUN 18/20
+Gerações:  36%|█████████████████████████▌                                             | 54/150 [00:04<00:07, 12.60it/s]
+    Early stopping na geração 55
+Gerações:  36%|█████████████████████████▌                                             | 54/150 [00:04<00:07, 12.39it/s]
+    Features: 6/30 | Fitness: 0.9733 | Acurácia Teste: 0.9386 | Tempo: 4.36s
+
+    RUN 19/20
+Gerações:  55%|██████████████████████████████████████▊                                | 82/150 [00:06<00:05, 12.60it/s]
+    Early stopping na geração 83
+Gerações:  55%|██████████████████████████████████████▊                                | 82/150 [00:06<00:05, 12.48it/s]
+    Features: 4/30 | Fitness: 0.9910 | Acurácia Teste: 0.8421 | Tempo: 6.57s
+
+    RUN 20/20
+Gerações:  37%|██████████████████████████▌                                            | 56/150 [00:04<00:07, 12.58it/s]
+    Early stopping na geração 57
+Gerações:  37%|██████████████████████████▌                                            | 56/150 [00:04<00:07, 12.44it/s]
+    Features: 7/30 | Fitness: 0.9732 | Acurácia Teste: 0.9298 | Tempo: 4.50s
+
+[4] Criando ENSEMBLE dos top-3 runs...
+    Ensemble Acurácia: 0.8421 (84.21%)
+
+======================================================================
+RESULTADOS FINAIS
+======================================================================
+
+ TABELA COMPARATIVA:
+------------------------------------------------------------------------------------------
+Método                              # Features           Acurácia Teste (%)        Tempo (s)
+------------------------------------------------------------------------------------------
+Baseline (sem seleção)              30                   92.98                     1.52
+GA Refinado (média ± std)           4.3 ± 1.9            90.04 ± 3.82              4.51
+GA + Ensemble (top-3)               -                    84.21                     -
+------------------------------------------------------------------------------------------
+
+ MELHOR RUN:
+    Features: 6/30 (20.0% do total)
+    Acurácia: 0.9386 (93.86%)
+    Ganho: +0.88%
+    Features: [np.str_('mean texture'), np.str_('radius error'), np.str_('texture error'), np.str_('perimeter error'), np.str_('worst radius'), np.str_('worst perimeter')]
+
+ PIOR RUN:
+    Features: 4/30
+    Acurácia: 0.8421 (84.21%)
+
+ ESTATÍSTICAS:
+    Melhoria média: -2.94%
+    Redução dimensional: -85.7%
+    Consistência (std): ±3.82%
+    Ensemble vs Baseline: -8.77%
+
+[3] Gerando gráficos...
+    Gráficos salvos: ga_refined_results.png
+
+Execução completa! GA Refinado com Regularização + Ensemble!
+
+======================================================================
+ ANÁLISE FINAL
+======================================================================
+Baseline melhor: -2.94%
+
+INSIGHTS:
+   • Features mais selecionadas: worst perimeter (11/20), worst texture (7/20), mean concave points (7/20), worst radius (6/20), perimeter error (6/20),
+   • Redução média: 30 → 4.3 features
+   • Consistência: 3.82% (quanto menor, melhor)
+   • Tempo médio: 4.51s por run
